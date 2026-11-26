@@ -1,0 +1,13 @@
+Ticker,Old_Type,New_Type,Reason
+ACGL,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Uptrend; location=Near High; fundamental=Stable/MINIMUM_COMPLETE
+AME,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Downtrend; location=Pullback; fundamental=Stable/MINIMUM_COMPLETE
+BAC,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Downtrend; location=Deep Pullback; fundamental=Stable/MINIMUM_COMPLETE
+BAH,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+BXP,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Mixed / Neutral; location=Pullback; fundamental=Stable/MINIMUM_COMPLETE
+CUBE,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+KRYS,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Mixed / Neutral; location=Pullback; fundamental=Stable/MINIMUM_COMPLETE
+PCVX,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/PENDING
+PINS,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Stable/MINIMUM_COMPLETE
+STN,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+TGTX,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+WTFC,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-11-25: trend=Mixed / Neutral; location=Pullback; fundamental=Stable/MINIMUM_COMPLETE

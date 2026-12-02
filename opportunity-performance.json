@@ -1,6 +1,6 @@
 {
-  "asOfDate": "2026-11-27",
-  "generatedAt": "2026-11-29T01:40:25.400230+00:00",
+  "asOfDate": "2026-12-01",
+  "generatedAt": "2026-12-02T12:55:10.450476+00:00",
   "methodVersion": "ROLLING_5_SESSION_BORDA_V1",
   "cohortDefinition": "For the current session's Core TYPE A/B/C Top20, sum rank points across the current and prior four US sessions: rank 1 earns 20 points through rank 20 earning 1; absence earns 0. Compare composite ranks 1-5 with 16-20.",
   "returnDefinition": "Close-to-close return from cohort date to the 5th, 10th, or 20th subsequent US market session; no look-ahead in cohort selection.",

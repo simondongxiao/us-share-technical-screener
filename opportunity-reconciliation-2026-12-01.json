@@ -1,0 +1,17 @@
+{
+  "technicalDate": "2026-12-01",
+  "previousOpportunityDate": "2026-11-27",
+  "expectedOpportunityUniverseCount": 889,
+  "actualOpportunityRecordCount": 889,
+  "missingExpectedTickers": [],
+  "unexpectedTickers": [],
+  "duplicateTickers": [],
+  "typeCounts": {
+    "UNCLASSIFIED": 889
+  },
+  "transitionCount": 0,
+  "fundamentalFreshness": {
+    "CARRIED_FORWARD": 758,
+    "MISSING": 131
+  }
+}

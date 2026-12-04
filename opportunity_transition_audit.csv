@@ -1,1 +1,69 @@
-﻿Ticker,Old_Type,New_Type,Reason
+Ticker,Old_Type,New_Type,Reason
+ACM,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+ALSN,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+AM,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Pullback; fundamental=Insufficient/PENDING
+ARMK,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+AVTR,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-12-03: trend=Downtrend; location=Deep Pullback; fundamental=Insufficient/PENDING
+BAH,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+BF-A,NOT_IN_PRIOR_UNIVERSE,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Near High; fundamental=Insufficient/PENDING
+CME,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+COST,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Near High; fundamental=Insufficient/PENDING
+CR,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+CUBE,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-12-03: trend=Mixed / Neutral; location=Near High; fundamental=Insufficient/PENDING
+DCI,NOT_IN_PRIOR_UNIVERSE,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Near High; fundamental=Insufficient/PENDING
+DIS,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+ECL,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+ENLT,NOT_IN_PRIOR_UNIVERSE,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Breakout; fundamental=Insufficient/PENDING
+EXR,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+FLS,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+GFS,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/PENDING
+GKOS,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+GMAB,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+HONA,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+HWM,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+IAG,NOT_IN_PRIOR_UNIVERSE,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/PENDING
+IBN,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+ICLR,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+INIO,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/PENDING
+JAN,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+KLAR,NOT_IN_PRIOR_UNIVERSE,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+KYMR,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+LH,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+LLYVA,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+LTH,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+LUV,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+MDGL,NOT_IN_PRIOR_UNIVERSE,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/PENDING
+MOG-A,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-12-03: trend=Mixed / Neutral; location=Pullback; fundamental=Insufficient/PENDING
+NTSK,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+NVMI,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/PENDING
+OGE,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+PCOR,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+PRAX,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+PSO,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-12-03: trend=Downtrend; location=Pullback; fundamental=Insufficient/PENDING
+QNT,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Near High; fundamental=Insufficient/PENDING
+R,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+RDY,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+RIG,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-12-03: trend=Downtrend; location=Deep Pullback; fundamental=Insufficient/PENDING
+RYAN,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+SAIL,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+SIRI,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+SITM,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/PENDING
+SKHY,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/INSUFFICIENT
+SMMT,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Near High; fundamental=Insufficient/PENDING
+SMTC,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Deep Pullback; fundamental=Insufficient/PENDING
+SOLS,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+STN,NOT_IN_PRIOR_UNIVERSE,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+SUI,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+SYRE,NOT_IN_PRIOR_UNIVERSE,UNCLASSIFIED,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+TGTX,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+TPG,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+TSLA,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+TTC,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+U,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+UPS,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+URI,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Near High; fundamental=Insufficient/PENDING
+VMRK,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+WAB,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+WTS,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Breakout; fundamental=Insufficient/PENDING
+YUM,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Uptrend; location=Near High; fundamental=Insufficient/PENDING
+ZS,UNCLASSIFIED,FUNDAMENTAL PENDING,Technical 2026-12-03: trend=Mixed / Neutral; location=Near High; fundamental=Insufficient/PENDING

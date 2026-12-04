@@ -134,7 +134,8 @@
       return '<tr><td>' + esc(item.horizon) + '个交易日</td><td>' + esc(item.matureCohorts) + ' / ' + esc(item.trackedCohorts) + '</td><td>' + pct(item.top20AverageReturnPct) + '</td><td>' + pct(item.high5AverageReturnPct) + '</td><td>' + pct(item.low5AverageReturnPct) + '</td><td>' + pct(item.highMinusLowPctPoints, '个百分点') + '</td><td>' + esc(item.conclusion) + '</td></tr>';
     }).join('');
     var selections = data.recentSelections || [];
-    var selectedDate = state.performanceSelectionDate || (data.latestSelection && data.latestSelection.selectionDate);
+    var defaultSelection = data.latestSelection && data.latestSelection.members.length ? data.latestSelection : (data.latestNonEmptySelection || data.latestSelection);
+    var selectedDate = state.performanceSelectionDate || (defaultSelection && defaultSelection.selectionDate);
     var latest = selections.find(function (item) { return item.selectionDate === selectedDate; }) || data.latestSelection;
     var groups = '';
     if (latest) {
@@ -146,14 +147,18 @@
         }).join('');
         return '<div class="oppPerfGroup"><b>' + title + '</b><div class="oppPerfTableWrap"><table class="oppPerfMemberTable"><thead><tr><th>综合排名</th><th>标的 / Type</th><th>积分</th><th>入榜日</th><th>平均名次</th><th>入选价</th><th>当前价</th><th>当前收益</th><th>5日</th><th>10日</th><th>20日</th></tr></thead><tbody>' + members + '</tbody></table></div></div>';
       }).join('');
-      groups = '<div class="oppPerfNote">当前查看选择日：' + esc(latest.selectionDate) + ' · 窗口覆盖 <span class="oppPerfStatus">' + esc(latest.windowCoverage) + '</span> · ' + (latest.status === 'VALID' ? '正式名单' : '预备名单，缺少 ' + esc(latest.missingSnapshotDates.join('、'))) + '</div><div class="oppPerfMembers">' + groups + '</div>';
+      groups = '<div class="oppPerfNote">当前查看选择日：' + esc(latest.selectionDate) + ' · 窗口覆盖 <span class="oppPerfStatus">' + esc(latest.windowCoverage) + '</span> · ' + (latest.status === 'VALID' ? '正式名单' : latest.status === 'EMPTY' ? '当日无 Core 入选股票' : '预备名单，缺少 ' + esc(latest.missingSnapshotDates.join('、'))) + '</div><div class="oppPerfMembers">' + groups + '</div>';
     }
     var historyRows = (data.selectionHistory || []).slice().reverse().map(function (item) {
-      return '<tr><td>' + esc(item.selectionDate) + '</td><td>' + esc(item.windowCoverage) + '</td><td>' + (item.status === 'VALID' ? '正式' : '预备') + '</td><td>' + esc(item.sessionsElapsed) + '</td><td>' + pct(item.high5CurrentReturnPct) + '</td><td>' + pct(item.low5CurrentReturnPct) + '</td><td>' + pct(item.highMinusLowCurrentPctPoints, '个百分点') + '</td></tr>';
+      return '<tr><td>' + esc(item.selectionDate) + '</td><td>' + esc(item.windowCoverage) + '</td><td>' + (item.status === 'VALID' ? '正式' : item.status === 'EMPTY' ? '无入选' : '预备') + '</td><td>' + esc(item.sessionsElapsed) + '</td><td>' + pct(item.high5CurrentReturnPct) + '</td><td>' + pct(item.low5CurrentReturnPct) + '</td><td>' + pct(item.highMinusLowCurrentPctPoints, '个百分点') + '</td></tr>';
     }).join('');
-    var picker = '<div class="oppPerfPicker"><span>查看具体选择日</span><select id="oppPerfSelection">' + selections.slice().reverse().map(function (item) { return '<option value="' + esc(item.selectionDate) + '"' + (latest && item.selectionDate === latest.selectionDate ? ' selected' : '') + '>' + esc(item.selectionDate) + ' · ' + esc(item.windowCoverage) + ' · ' + (item.status === 'VALID' ? '正式' : '预备') + '</option>'; }).join('') + '</select></div>';
+    var picker = '<div class="oppPerfPicker"><span>查看具体选择日</span><select id="oppPerfSelection">' + selections.slice().reverse().map(function (item) { return '<option value="' + esc(item.selectionDate) + '"' + (latest && item.selectionDate === latest.selectionDate ? ' selected' : '') + '>' + esc(item.selectionDate) + ' · ' + esc(item.windowCoverage) + ' · ' + (item.status === 'VALID' ? '正式' : item.status === 'EMPTY' ? '无入选' : '预备') + '</option>'; }).join('') + '</select></div>';
     host.innerHTML = '<div class="oppPerformanceHead"><div><b>近5日综合排名收益跟踪</b><span>以当日 Core Top20 为范围；最近5个交易日每日第1名计20分、第20名计1分、未入榜计0分，累计积分后比较前5与后5。</span></div><span class="oppEvidence">' + esc(data.overallConclusion) + '</span></div><div class="oppPerfTableWrap"><table class="oppPerfTable"><thead><tr><th>选择日</th><th>窗口覆盖</th><th>状态</th><th>已运行交易日</th><th>前5当前收益</th><th>后5当前收益</th><th>前5－后5</th></tr></thead><tbody>' + historyRows + '</tbody></table></div>' + picker + groups + '<div class="oppPerfNote">以下为完整5日窗口批次的正式前瞻统计；不足5日的预备名单不纳入。</div><div class="oppPerfTableWrap"><table class="oppPerfTable"><thead><tr><th>观察期</th><th>成熟批次 / 正式批次</th><th>前20平均</th><th>综合前5</th><th>综合后5</th><th>前5－后5</th><th>判断</th></tr></thead><tbody>' + horizonRows + '</tbody></table></div><div class="oppPerfNote">收盘口径；少于10个成熟批次不判断明显差异。明确差异至少需要20个成熟批次、平均差≥2个百分点且批次自举95%区间不含0。</div>';
     var selection = document.getElementById('oppPerfSelection');
+    host.insertAdjacentHTML('beforeend', '<div class="oppPerfNote">不同选择日的名单可能重叠；缺少完整入场或到期价格的批次不进入正式组间收益统计。</div>');
+    if (data.latestSelection && data.latestSelection.status === 'EMPTY') {
+      host.insertAdjacentHTML('afterbegin', '<div class="oppPerfNote">' + esc(data.asOfDate) + '：当日无 Core Top20；下方保留历史选择日的原始名单并更新跟踪收益，历史名单不代表今日推荐。</div>');
+    }
     if (selection) selection.onchange = function (event) { state.performanceSelectionDate = event.target.value; renderPerformance(); };
   }
   function render() {
